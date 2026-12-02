@@ -1,0 +1,50 @@
+RQ1 Spearman 상관 (n = 19,738 영상)
+
+== 특징 × 지표 ρ  (Y1 조회 / Y2 조회수 대비 좋아요 / Y3 조회수 대비 댓글)
+target                       Y1     Y2     Y3
+feature_label                                
+Cover: brightness        -0.040 -0.014 -0.004
+Cover: saturation        -0.003  0.026  0.124
+Cover: colorfulness      -0.037 -0.003  0.108
+Cover: contrast           0.034 -0.043 -0.107
+Cover: visual complexity -0.020 -0.041  0.050
+Cover: has face           0.113 -0.136 -0.129
+Cover: face size          0.133 -0.151 -0.151
+Cover: text area          0.036  0.029  0.045
+Cover: # text blocks      0.007  0.035  0.083
+Title: # words           -0.025  0.014 -0.003
+Title: # hashtags        -0.103  0.108  0.051
+Title: has '?'           -0.028  0.040  0.051
+Title: has '!'           -0.049  0.057  0.100
+Title: has number        -0.021 -0.068 -0.036
+
+BH 보정 후 q < 0.05: 35/42개
+|ρ| ≥ 0.1 (작은 효과 이상): 11/42개
+
+== 조회와 반응에서 다르게 나타나는 특징
+   [반대] 두 지표에서 |ρ| ≥ 0.05이면서 부호가 반대
+   [한쪽] 한 지표에서 |ρ| ≥ 0.1인데 다른 지표에서는 |ρ| < 0.03
+  [한쪽] Cover: saturation: Y1 -0.003 / Y2 +0.026 / Y3 +0.124
+  [한쪽] Cover: colorfulness: Y1 -0.037 / Y2 -0.003 / Y3 +0.108
+  [반대] Cover: has face: Y1 +0.113 / Y2 -0.136 / Y3 -0.129
+  [반대] Cover: face size: Y1 +0.133 / Y2 -0.151 / Y3 -0.151
+  [반대] Title: # hashtags: Y1 -0.103 / Y2 +0.108 / Y3 +0.051
+
+== 카테고리 강건성: 상위 4개 카테고리 중 전체와 부호가 같은 개수 (|ρ| ≥ 0.05인 결과만)
+  Cover: saturation            Y3: ρ=+0.124, 같은 부호 4/4
+  Cover: colorfulness          Y3: ρ=+0.108, 같은 부호 2/4
+  Cover: contrast              Y3: ρ=-0.107, 같은 부호 4/4
+  Cover: has face              Y1: ρ=+0.113, 같은 부호 3/4
+  Cover: has face              Y2: ρ=-0.136, 같은 부호 4/4
+  Cover: has face              Y3: ρ=-0.129, 같은 부호 2/4
+  Cover: face size             Y1: ρ=+0.133, 같은 부호 3/4
+  Cover: face size             Y2: ρ=-0.151, 같은 부호 4/4
+  Cover: face size             Y3: ρ=-0.151, 같은 부호 2/4
+  Cover: # text blocks         Y3: ρ=+0.083, 같은 부호 1/4
+  Title: # hashtags            Y1: ρ=-0.103, 같은 부호 4/4
+  Title: # hashtags            Y2: ρ=+0.108, 같은 부호 4/4
+  Title: # hashtags            Y3: ρ=+0.051, 같은 부호 4/4
+  Title: has '?'               Y3: ρ=+0.051, 같은 부호 2/4
+  Title: has '!'               Y2: ρ=+0.057, 같은 부호 3/4
+  Title: has '!'               Y3: ρ=+0.100, 같은 부호 3/4
+  Title: has number            Y2: ρ=-0.068, 같은 부호 4/4

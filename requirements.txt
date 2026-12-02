@@ -1,0 +1,7 @@
+numpy
+pandas
+pillow
+matplotlib
+opencv-python
+scipy
+easyocr   # 커버 글자 검출(GPU)용. 02_cover_features.py --part text 에서만 필요

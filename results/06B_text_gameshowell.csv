@@ -1,0 +1,46 @@
+scope,target,pair,mean_diff,cohen_d,p_gh
+ALL,Y1,some(1-10%) - none(<1%),0.08818,0.18963,0.0
+ALL,Y1,lots(>=10%) - none(<1%),0.02636,0.05743,0.00914
+ALL,Y1,lots(>=10%) - some(1-10%),-0.06182,-0.13199,0.0
+ALL,Y2,some(1-10%) - none(<1%),-0.07696,-0.11343,0.0
+ALL,Y2,lots(>=10%) - none(<1%),0.06283,0.09747,0.0
+ALL,Y2,lots(>=10%) - some(1-10%),0.1398,0.217,0.0
+ALL,Y3,some(1-10%) - none(<1%),-0.1902,-0.17792,0.0
+ALL,Y3,lots(>=10%) - none(<1%),0.1452,0.14259,0.0
+ALL,Y3,lots(>=10%) - some(1-10%),0.3354,0.32721,0.0
+Game,Y1,some(1-10%) - none(<1%),0.03738,0.08913,0.05764
+Game,Y1,lots(>=10%) - none(<1%),0.06721,0.15965,5e-05
+Game,Y1,lots(>=10%) - some(1-10%),0.02984,0.07024,0.06148
+Game,Y2,some(1-10%) - none(<1%),-0.00308,-0.0056,0.98897
+Game,Y2,lots(>=10%) - none(<1%),-0.04924,-0.09141,0.0438
+Game,Y2,lots(>=10%) - some(1-10%),-0.04616,-0.08947,0.01151
+Game,Y3,some(1-10%) - none(<1%),0.04675,0.05056,0.40282
+Game,Y3,lots(>=10%) - none(<1%),-0.08523,-0.09471,0.03409
+Game,Y3,lots(>=10%) - some(1-10%),-0.13198,-0.15038,0.0
+Film and Television Works,Y1,some(1-10%) - none(<1%),0.11226,0.25238,0.0
+Film and Television Works,Y1,lots(>=10%) - none(<1%),0.03941,0.08414,0.25986
+Film and Television Works,Y1,lots(>=10%) - some(1-10%),-0.07284,-0.15517,0.0043
+Film and Television Works,Y2,some(1-10%) - none(<1%),-0.1203,-0.1673,1e-05
+Film and Television Works,Y2,lots(>=10%) - none(<1%),0.02422,0.0345,0.78089
+Film and Television Works,Y2,lots(>=10%) - some(1-10%),0.14452,0.21464,1e-05
+Film and Television Works,Y3,some(1-10%) - none(<1%),-0.12292,-0.12117,0.00212
+Film and Television Works,Y3,lots(>=10%) - none(<1%),0.02671,0.0259,0.87345
+Film and Television Works,Y3,lots(>=10%) - some(1-10%),0.14962,0.15105,0.00457
+Anime,Y1,some(1-10%) - none(<1%),0.04899,0.11906,0.00076
+Anime,Y1,lots(>=10%) - none(<1%),0.02666,0.06581,0.35969
+Anime,Y1,lots(>=10%) - some(1-10%),-0.02233,-0.05457,0.46216
+Anime,Y2,some(1-10%) - none(<1%),-0.06161,-0.11052,0.00213
+Anime,Y2,lots(>=10%) - none(<1%),-0.07953,-0.14079,0.01003
+Anime,Y2,lots(>=10%) - some(1-10%),-0.01792,-0.03231,0.76942
+Anime,Y3,some(1-10%) - none(<1%),-0.22687,-0.22717,0.0
+Anime,Y3,lots(>=10%) - none(<1%),-0.0267,-0.02852,0.81845
+Anime,Y3,lots(>=10%) - some(1-10%),0.20017,0.20901,1e-05
+Daily Sharing,Y1,some(1-10%) - none(<1%),0.08387,0.17995,0.00177
+Daily Sharing,Y1,lots(>=10%) - none(<1%),0.08639,0.1822,0.00363
+Daily Sharing,Y1,lots(>=10%) - some(1-10%),0.00252,0.00527,0.99443
+Daily Sharing,Y2,some(1-10%) - none(<1%),0.07341,0.10131,0.13028
+Daily Sharing,Y2,lots(>=10%) - none(<1%),0.12017,0.16661,0.00898
+Daily Sharing,Y2,lots(>=10%) - some(1-10%),0.04676,0.06477,0.42935
+Daily Sharing,Y3,some(1-10%) - none(<1%),-0.09046,-0.09218,0.18579
+Daily Sharing,Y3,lots(>=10%) - none(<1%),-0.01191,-0.01159,0.977
+Daily Sharing,Y3,lots(>=10%) - some(1-10%),0.07855,0.07727,0.3064

@@ -1,0 +1,169 @@
+﻿category,n,feature,target,rho
+Game,5259,cover_brightness,Y1,-0.0107
+Game,5259,cover_brightness,Y2,-0.0995
+Game,5259,cover_brightness,Y3,-0.0987
+Game,5259,cover_saturation,Y1,0.0592
+Game,5259,cover_saturation,Y2,0.0037
+Game,5259,cover_saturation,Y3,0.064
+Game,5259,cover_colorfulness,Y1,0.0653
+Game,5259,cover_colorfulness,Y2,-0.0993
+Game,5259,cover_colorfulness,Y3,-0.0365
+Game,5259,cover_contrast,Y1,0.0251
+Game,5259,cover_contrast,Y2,-0.0002
+Game,5259,cover_contrast,Y3,-0.0258
+Game,5259,cover_edge_density,Y1,0.1149
+Game,5259,cover_edge_density,Y2,-0.1392
+Game,5259,cover_edge_density,Y3,-0.0861
+Game,5259,cover_has_face,Y1,0.0218
+Game,5259,cover_has_face,Y2,-0.0303
+Game,5259,cover_has_face,Y3,0.0027
+Game,5259,cover_face_area,Y1,0.0176
+Game,5259,cover_face_area,Y2,-0.0305
+Game,5259,cover_face_area,Y3,0.0034
+Game,5259,cover_text_area,Y1,0.0718
+Game,5259,cover_text_area,Y2,-0.0496
+Game,5259,cover_text_area,Y3,-0.0623
+Game,5259,cover_n_text_boxes,Y1,0.0945
+Game,5259,cover_n_text_boxes,Y2,-0.0513
+Game,5259,cover_n_text_boxes,Y3,-0.0054
+Game,5259,title_n_words,Y1,-0.0363
+Game,5259,title_n_words,Y2,-0.0223
+Game,5259,title_n_words,Y3,-0.0247
+Game,5259,title_n_hashtag,Y1,-0.0729
+Game,5259,title_n_hashtag,Y2,0.0693
+Game,5259,title_n_hashtag,Y3,0.0359
+Game,5259,title_has_q,Y1,-0.0075
+Game,5259,title_has_q,Y2,-0.0132
+Game,5259,title_has_q,Y3,-0.0181
+Game,5259,title_has_excl,Y1,-0.0225
+Game,5259,title_has_excl,Y2,-0.0613
+Game,5259,title_has_excl,Y3,-0.0218
+Game,5259,title_has_digit,Y1,-0.0577
+Game,5259,title_has_digit,Y2,-0.1125
+Game,5259,title_has_digit,Y3,-0.0979
+Film and Television Works,4565,cover_brightness,Y1,0.0101
+Film and Television Works,4565,cover_brightness,Y2,0.0315
+Film and Television Works,4565,cover_brightness,Y3,0.0536
+Film and Television Works,4565,cover_saturation,Y1,-0.0179
+Film and Television Works,4565,cover_saturation,Y2,0.0141
+Film and Television Works,4565,cover_saturation,Y3,0.0252
+Film and Television Works,4565,cover_colorfulness,Y1,-0.0143
+Film and Television Works,4565,cover_colorfulness,Y2,0.0012
+Film and Television Works,4565,cover_colorfulness,Y3,0.0503
+Film and Television Works,4565,cover_contrast,Y1,0.0363
+Film and Television Works,4565,cover_contrast,Y2,-0.0291
+Film and Television Works,4565,cover_contrast,Y3,-0.0314
+Film and Television Works,4565,cover_edge_density,Y1,0.0043
+Film and Television Works,4565,cover_edge_density,Y2,-0.0067
+Film and Television Works,4565,cover_edge_density,Y3,-0.02
+Film and Television Works,4565,cover_has_face,Y1,0.0548
+Film and Television Works,4565,cover_has_face,Y2,-0.0515
+Film and Television Works,4565,cover_has_face,Y3,-0.048
+Film and Television Works,4565,cover_face_area,Y1,0.0743
+Film and Television Works,4565,cover_face_area,Y2,-0.0758
+Film and Television Works,4565,cover_face_area,Y3,-0.0522
+Film and Television Works,4565,cover_text_area,Y1,0.0874
+Film and Television Works,4565,cover_text_area,Y2,-0.0502
+Film and Television Works,4565,cover_text_area,Y3,-0.0243
+Film and Television Works,4565,cover_n_text_boxes,Y1,0.0434
+Film and Television Works,4565,cover_n_text_boxes,Y2,-0.0312
+Film and Television Works,4565,cover_n_text_boxes,Y3,-0.0171
+Film and Television Works,4565,title_n_words,Y1,0.0034
+Film and Television Works,4565,title_n_words,Y2,-0.0002
+Film and Television Works,4565,title_n_words,Y3,-0.0072
+Film and Television Works,4565,title_n_hashtag,Y1,-0.0408
+Film and Television Works,4565,title_n_hashtag,Y2,0.052
+Film and Television Works,4565,title_n_hashtag,Y3,0.0474
+Film and Television Works,4565,title_has_q,Y1,-0.034
+Film and Television Works,4565,title_has_q,Y2,0.0541
+Film and Television Works,4565,title_has_q,Y3,0.0513
+Film and Television Works,4565,title_has_excl,Y1,-0.0544
+Film and Television Works,4565,title_has_excl,Y2,0.0884
+Film and Television Works,4565,title_has_excl,Y3,0.0657
+Film and Television Works,4565,title_has_digit,Y1,0.0028
+Film and Television Works,4565,title_has_digit,Y2,-0.0248
+Film and Television Works,4565,title_has_digit,Y3,0.011
+Anime,4452,cover_brightness,Y1,-0.0247
+Anime,4452,cover_brightness,Y2,-0.087
+Anime,4452,cover_brightness,Y3,-0.0714
+Anime,4452,cover_saturation,Y1,0.0713
+Anime,4452,cover_saturation,Y2,-0.0142
+Anime,4452,cover_saturation,Y3,0.1791
+Anime,4452,cover_colorfulness,Y1,0.0619
+Anime,4452,cover_colorfulness,Y2,-0.1235
+Anime,4452,cover_colorfulness,Y3,0.0486
+Anime,4452,cover_contrast,Y1,-0.0573
+Anime,4452,cover_contrast,Y2,0.0385
+Anime,4452,cover_contrast,Y3,-0.1304
+Anime,4452,cover_edge_density,Y1,-0.0361
+Anime,4452,cover_edge_density,Y2,-0.1313
+Anime,4452,cover_edge_density,Y3,-0.1911
+Anime,4452,cover_has_face,Y1,-0.0146
+Anime,4452,cover_has_face,Y2,-0.0557
+Anime,4452,cover_has_face,Y3,0.016
+Anime,4452,cover_face_area,Y1,-0.006
+Anime,4452,cover_face_area,Y2,-0.0459
+Anime,4452,cover_face_area,Y3,0.0191
+Anime,4452,cover_text_area,Y1,0.043
+Anime,4452,cover_text_area,Y2,-0.0664
+Anime,4452,cover_text_area,Y3,-0.0772
+Anime,4452,cover_n_text_boxes,Y1,0.0105
+Anime,4452,cover_n_text_boxes,Y2,-0.0558
+Anime,4452,cover_n_text_boxes,Y3,-0.0864
+Anime,4452,title_n_words,Y1,-0.0049
+Anime,4452,title_n_words,Y2,0.0077
+Anime,4452,title_n_words,Y3,-0.0014
+Anime,4452,title_n_hashtag,Y1,-0.035
+Anime,4452,title_n_hashtag,Y2,0.0919
+Anime,4452,title_n_hashtag,Y3,0.0161
+Anime,4452,title_has_q,Y1,0.0045
+Anime,4452,title_has_q,Y2,0.0042
+Anime,4452,title_has_q,Y3,-0.0008
+Anime,4452,title_has_excl,Y1,0.0052
+Anime,4452,title_has_excl,Y2,0.0128
+Anime,4452,title_has_excl,Y3,0.0274
+Anime,4452,title_has_digit,Y1,-0.0162
+Anime,4452,title_has_digit,Y2,-0.0653
+Anime,4452,title_has_digit,Y3,-0.0145
+Daily Sharing,2127,cover_brightness,Y1,0.03
+Daily Sharing,2127,cover_brightness,Y2,-0.0607
+Daily Sharing,2127,cover_brightness,Y3,-0.0483
+Daily Sharing,2127,cover_saturation,Y1,0.0199
+Daily Sharing,2127,cover_saturation,Y2,-0.0423
+Daily Sharing,2127,cover_saturation,Y3,0.0177
+Daily Sharing,2127,cover_colorfulness,Y1,0.0571
+Daily Sharing,2127,cover_colorfulness,Y2,-0.0925
+Daily Sharing,2127,cover_colorfulness,Y3,-0.0082
+Daily Sharing,2127,cover_contrast,Y1,0.0607
+Daily Sharing,2127,cover_contrast,Y2,-0.0407
+Daily Sharing,2127,cover_contrast,Y3,-0.0366
+Daily Sharing,2127,cover_edge_density,Y1,0.0599
+Daily Sharing,2127,cover_edge_density,Y2,-0.2349
+Daily Sharing,2127,cover_edge_density,Y3,-0.0427
+Daily Sharing,2127,cover_has_face,Y1,0.0594
+Daily Sharing,2127,cover_has_face,Y2,-0.0679
+Daily Sharing,2127,cover_has_face,Y3,-0.0453
+Daily Sharing,2127,cover_face_area,Y1,0.0467
+Daily Sharing,2127,cover_face_area,Y2,-0.0641
+Daily Sharing,2127,cover_face_area,Y3,-0.0484
+Daily Sharing,2127,cover_text_area,Y1,0.0796
+Daily Sharing,2127,cover_text_area,Y2,0.085
+Daily Sharing,2127,cover_text_area,Y3,-0.0099
+Daily Sharing,2127,cover_n_text_boxes,Y1,0.0554
+Daily Sharing,2127,cover_n_text_boxes,Y2,0.0741
+Daily Sharing,2127,cover_n_text_boxes,Y3,0.0006
+Daily Sharing,2127,title_n_words,Y1,-0.0518
+Daily Sharing,2127,title_n_words,Y2,0.0764
+Daily Sharing,2127,title_n_words,Y3,0.0046
+Daily Sharing,2127,title_n_hashtag,Y1,-0.1163
+Daily Sharing,2127,title_n_hashtag,Y2,0.1054
+Daily Sharing,2127,title_n_hashtag,Y3,0.0038
+Daily Sharing,2127,title_has_q,Y1,0.0076
+Daily Sharing,2127,title_has_q,Y2,0.0077
+Daily Sharing,2127,title_has_q,Y3,0.015
+Daily Sharing,2127,title_has_excl,Y1,-0.0011
+Daily Sharing,2127,title_has_excl,Y2,0.0998
+Daily Sharing,2127,title_has_excl,Y3,0.1085
+Daily Sharing,2127,title_has_digit,Y1,0.0394
+Daily Sharing,2127,title_has_digit,Y2,-0.1014
+Daily Sharing,2127,title_has_digit,Y3,-0.0717

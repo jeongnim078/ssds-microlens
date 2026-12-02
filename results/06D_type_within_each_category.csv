@@ -1,0 +1,11 @@
+category,n,types,eta2_Y1,top_Y1,eta2_Y2,top_Y2,eta2_Y3,top_Y3
+Game,5183,drawn(anime+game):4943 / person:189 / food:51,0.0007,person,0.0003,food,0.0025,drawn(anime+game)
+Film and Television Works,4565,person:3432 / drawn(anime+game):759 / food:188 / other:77 / animal:55 / scenery:54,0.0315,food,0.0114,drawn(anime+game),0.016,drawn(anime+game)
+Anime,4374,drawn(anime+game):4049 / person:229 / food:96,0.0078,person,0.0019,drawn(anime+game),0.0002,food
+Daily Sharing,2127,person:846 / food:443 / drawn(anime+game):440 / other:173 / scenery:149 / animal:76,0.0172,animal,0.0286,drawn(anime+game),0.0414,drawn(anime+game)
+Delicacy,651,food:566 / person:85,0.002,food,0.001,food,0.0021,food
+Video Clip,478,person:270 / drawn(anime+game):208,0.0304,person,0.0031,drawn(anime+game),0.0282,drawn(anime+game)
+Music,381,person:277 / drawn(anime+game):104,0.0241,person,0.0204,drawn(anime+game),0.0002,drawn(anime+game)
+Others,243,drawn(anime+game):160 / person:83,0.0171,person,0.0666,drawn(anime+game),0.1253,drawn(anime+game)
+Sports,191,person:101 / drawn(anime+game):90,0.002,drawn(anime+game),0.0038,person,0.0082,drawn(anime+game)
+Emotion,113,person:60 / drawn(anime+game):53,0.0141,person,0.0602,drawn(anime+game),0.0963,drawn(anime+game)
