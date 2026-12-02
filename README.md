@@ -68,6 +68,36 @@ python src/06_cover_analysis.py
 python src/07_cover_typicality.py
 ```
 
+## 팀 작업 방법 (브랜치)
+
+`main`은 공유용 기준 버전입니다. **각자 실험은 자기 브랜치에서** 하고, 서로의 결과를 덮어쓰지 않도록 합니다.
+
+### 처음 한 번
+```bash
+git clone https://github.com/jeongnim078/ssds-microlens.git
+cd ssds-microlens
+# MicroLens 데이터 파일을 이 폴더(src와 같은 위치)에 넣기 → "실행 방법" 참고
+```
+
+### 실험할 때마다
+```bash
+git checkout main
+git pull                                    # 최신 main 받기
+git checkout -b 이름/실험내용                # 예: soyeon/text-features, hyunwoo/k2-anova
+# ... 코드 수정·실행 ...
+git add src/새스크립트.py results/새결과.png
+git commit -m "무엇을 했는지 한 줄로"
+git push -u origin 이름/실험내용
+```
+
+### 규칙
+- **브랜치 이름**: `이름/실험내용` (영문 소문자, 단어는 `-`로 연결)
+- **새 스크립트는 다음 번호로 추가**합니다 (예: `08_...py`). 기존 `00~07` 스크립트를 고쳐야 하면 브랜치에서 고치고 커밋 메시지에 이유를 적습니다.
+- **결과 파일 이름에 스크립트 번호를 붙입니다** (예: `08_summary.txt`, `fig08_....png`). 다른 사람 결과를 덮어쓰지 않기 위해서입니다.
+- **데이터 파일은 절대 커밋하지 않습니다** (`.gitignore`에 등록되어 있음). `git status`에 `.csv`, `.zip`, `.npy`가 잔뜩 보이면 커밋하기 전에 확인하세요.
+- 결과를 `main`에 합치고 싶으면 GitHub에서 **Pull Request**를 열고 팀에 공유합니다. 합칠지는 함께 보고 정합니다.
+- 브랜치를 만들기 전에 꼭 `git pull`로 최신 `main`을 받아 주세요.
+
 ## 지표 정의
 
 | 기호 | 지표 | 정의 |
