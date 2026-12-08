@@ -12,6 +12,7 @@
 3. **그 유형 효과도 대부분 카테고리 차이**: 같은 카테고리 안에서 비교하면 η²가 약 0.006으로 줄어든다. 다만 방향(인물=조회 쪽, 그림=반응 쪽)은 유지된다.
 4. **커버 글자**: 글자가 조금(면적 1~10%) 있는 커버가 가장 많이 조회된다(4개 카테고리 모두). 글자와 댓글의 관계는 카테고리를 나누면 사라진다(심슨의 역설).
 5. **커버 전형성**: "카테고리에 어울리는 커버일수록 유리하다"는 가설은 지지되지 않았다(η² ≤ 0.002).
+6. **카테고리별 조회→반응 전환**: 카테고리가 조회 대비 좋아요(η² = 0.11)·댓글(η² = 0.17)을 커버보다 훨씬 크게 설명한다. 모든 카테고리에서 좋아요는 조회보다 덜 비례적으로 늘었고(ln–ln 기울기 0.63–0.88, 전체 0.65), 영화·드라마는 전환 수준(좋아요 −0.35, 댓글 −0.58)과 기울기(0.63)가 모두 가장 낮다. 대중적 콘텐츠가 관심 낮은 시청자까지 끌어들인다는 '시청자 희석' 설명과 부분적으로 맞는다.
 
 ⚠️ 모든 결과는 상관 관계이며 인과가 아닙니다. MicroLens는 좋아요 1만 이상 영상만 포함하고, 시청 시간 정보가 없어 "반응"은 좋아요·댓글 같은 **명시적 반응**만을 뜻합니다.
 
@@ -55,6 +56,7 @@ pip install open_clip_torch   # 05단계(CLIP 분류)에만 필요
 | `05_cover_content_type.py` | CLIP 제로샷으로 커버 유형 분류 (person/anime/game/food/animal/scenery/other) | Kaggle | `cover_content.csv`, 검증용 100장 |
 | `06_cover_analysis.py` | 카테고리별 커버 차이, 글자 3집단 ANOVA, 얼굴 효과 재분석, 카테고리 안 비교 | 로컬 | 그림 3~6, `06A~D_*` |
 | `07_cover_typicality.py` | 커버 전형성 가설 | 로컬 | 그림 7, `07_*` |
+| `08_conversion_by_category.py` | 카테고리별 조회→반응 전환: 전환 수준 Welch ANOVA, 카테고리별 ln–ln 기울기 | 로컬 | 그림 8, `08_*` |
 
 ```bash
 python src/01_build_targets.py
@@ -66,6 +68,7 @@ python src/04_rq1_correlation.py
 python src/05_cover_content_type.py
 python src/06_cover_analysis.py
 python src/07_cover_typicality.py
+python src/08_conversion_by_category.py
 ```
 
 ## 팀 작업 방법 (브랜치)
@@ -119,6 +122,7 @@ git push -u origin 이름/실험내용
 | `fig05_text_groups.png` | 커버 글자 면적 3집단별 조회·반응 |
 | `fig06_cover_type.png` | 커버 유형별 조회·반응: 전체 vs 같은 카테고리 안 |
 | `fig07_typicality.png` | 커버 전형성 3분위별 조회·반응 |
+| `fig08_conversion.png` | 카테고리별 전환 수준과 조회→좋아요·댓글 기울기 |
 | `*_summary.txt` | 각 단계의 사람이 읽기 쉬운 요약 |
 | `05_content_type_check.csv` | CLIP 분류 수작업 검증용 무작위 100장 (`manual_type_1/2` 칸을 채워 주세요) |
 
@@ -129,6 +133,8 @@ git push -u origin 이름/실험내용
 - 제목은 중국어 원문의 기계 번역
 - 얼굴 검출(Haar)은 실사 정면 얼굴용이라 애니·게임 캐릭터 얼굴은 잘 못 잡음
 - CLIP은 애니와 게임 화면을 자주 혼동함 → 둘을 묶은 버전도 함께 분석
+- 영상 길이 정보가 없어 길이에 따른 전환은 분석하지 못함
+- 좋아요 1만 이상만 포함되어 조회가 적은 쪽이 잘려, 전환 기울기가 작게 추정될 수 있음
 
 ## 데이터 출처
 
