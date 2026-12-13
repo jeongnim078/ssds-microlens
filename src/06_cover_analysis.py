@@ -227,6 +227,15 @@ if HAS_CONTENT:
     log(tDM[tDM.kind == "within_category"].pivot(index="type", columns="target", values="mean")
             .reindex(TYPES).round(3).to_string())
 
+    # 강건성: CLIP 확신도 0.5 이상인 영상만으로 같은 비교 반복
+    dR = dD[dD.content_conf >= 0.5].copy()
+    log(f"\n강건성: CLIP 확신도 ≥ 0.5 영상만 ({len(dR):,}개, {len(dR) / len(dD):.0%})")
+    for y in YS:
+        dR[f"{y}_wc"] = dR[y] - dR.groupby("category_merged")[y].transform("mean")
+        raw = welch_anova([dR.loc[dR.ctype == t, y].values for t in TYPES])[4]
+        wc = welch_anova([dR.loc[dR.ctype == t, f"{y}_wc"].values for t in TYPES])[4]
+        log(f"  {y}: η² raw {raw:.4f} → within_category {wc:.4f}")
+
     # 카테고리별로 따로: 유형이 2개 이상(각 50개 이상) 섞인 카테고리
     rowsDC = []
     for c, g in dD.groupby("category_merged"):
