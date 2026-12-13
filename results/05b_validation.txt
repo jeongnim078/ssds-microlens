@@ -1,0 +1,15 @@
+검증 표본 100장, 평가자 3명
+사람 간 일치도 Fleiss' κ = 0.89
+다수결 라벨 있는 영상 100장 (과반 없음 0장 제외)
+CLIP 정확도 (7유형) = 72%, Cohen's κ = 0.62
+CLIP 정확도 (사람·그림·기타 3그룹) = 86%
+
+혼동표 (행 = 사람 다수결, 열 = CLIP):
+content_type  animal  anime  food  game  other  person  scenery
+row_0                                                          
+animal             3      0     0     0      0       0        0
+anime              0     18     0    12      0       0        0
+game               0      0     0    25      0       0        0
+other              0      1     1     2      0       2        0
+person             1      1     2     1      2      25        1
+scenery            0      0     1     0      0       1        1
