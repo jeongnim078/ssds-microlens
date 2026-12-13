@@ -104,6 +104,13 @@ log("\n※ 댓글 수는 플랫폼 전체가 아니라 샘플 유저 10만 명�
 log("※ 기울기 순위와 전환 수준 순위가 같은 방향인지 확인:"
     f" Spearman(slope_like, Y2_mean) = {stats.spearmanr(t.slope_like, t.Y2_mean)[0]:+.2f},"
     f" Spearman(slope_comment, Y3_mean) = {stats.spearmanr(t.slope_comment, t.Y3_mean)[0]:+.2f}")
+# 희석 가설: 대중적(조회수 중앙값이 높은) 카테고리일수록 기울기가 낮아야 함 → ρ < 0이면 지지
+log(f"\nC. 희석 가설 (대중성 = 카테고리 조회수 중앙값, n = {len(t)})")
+for tag in ["like", "comment"]:
+    rho, p = stats.spearmanr(t.median_views, t[f"slope_{tag}"])
+    log(f"  Spearman(median_views, slope_{tag}) = {rho:+.2f}, p = {p:.3f}")
+log(t.sort_values("median_views", ascending=False)[["category", "n", "median_views", "slope_like"]]
+    .round(3).to_string(index=False))
 (RESULTS / "08_summary.txt").write_text("\n".join(LOG), encoding="utf-8")
 
 # ------------------------------------------------------------------ 그림 8

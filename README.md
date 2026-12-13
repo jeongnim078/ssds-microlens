@@ -12,7 +12,8 @@
 3. **그 유형 효과도 대부분 카테고리 차이**: 같은 카테고리 안에서 비교하면 η²가 약 0.006으로 줄어든다. 다만 방향(인물=조회 쪽, 그림=반응 쪽)은 유지된다.
 4. **커버 글자**: 글자가 조금(면적 1~10%) 있는 커버가 가장 많이 조회된다(4개 카테고리 모두). 글자와 댓글의 관계는 카테고리를 나누면 사라진다(심슨의 역설).
 5. **커버 전형성**: "카테고리에 어울리는 커버일수록 유리하다"는 가설은 지지되지 않았다(η² ≤ 0.002).
-6. **카테고리별 조회→반응 전환**: 카테고리가 조회 대비 좋아요(η² = 0.11)·댓글(η² = 0.17)을 커버보다 훨씬 크게 설명한다. 모든 카테고리에서 좋아요는 조회보다 덜 비례적으로 늘었고(ln–ln 기울기 0.63–0.88, 전체 0.65), 영화·드라마는 전환 수준(좋아요 −0.35, 댓글 −0.58)과 기울기(0.63)가 모두 가장 낮다. 대중적 콘텐츠가 관심 낮은 시청자까지 끌어들인다는 '시청자 희석' 설명과 부분적으로 맞는다.
+6. **카테고리별 조회→반응 전환**: 카테고리가 조회 대비 좋아요(η² = 0.11)·댓글(η² = 0.17)을 커버보다 훨씬 크게 설명한다. 모든 카테고리에서 좋아요는 조회보다 덜 비례적으로 늘었고(ln–ln 기울기 0.63–0.88, 전체 0.65), 영화·드라마는 전환 수준(좋아요 −0.35, 댓글 −0.58)과 기울기(0.63)가 모두 가장 낮다. 대중성(카테고리 조회수 중앙값)과 기울기의 상관은 댓글 ρ = −0.69(p = .006), 좋아요 ρ = −0.21(p = .47)로, '시청자 희석' 가설은 댓글에서만 지지된다.
+7. **제목 해시태그**: 해시태그를 쓴 영상은 조회가 적고(d = −0.20) 조회수 대비 좋아요(d = +0.22)·댓글(d = +0.13)은 많다. 카테고리를 통제하면 계수가 약 3분의 1 줄지만 대부분 남는다(`notebooks/09_hashtag_analysis.ipynb`).
 
 ⚠️ 모든 결과는 상관 관계이며 인과가 아닙니다. MicroLens는 좋아요 1만 이상 영상만 포함하고, 시청 시간 정보가 없어 "반응"은 좋아요·댓글 같은 **명시적 반응**만을 뜻합니다.
 
@@ -54,9 +55,11 @@ pip install open_clip_torch   # 05단계(CLIP 분류)에만 필요
 | `03_title_features.py` | 제목 특징: 단어 수·해시태그·물음표·느낌표·숫자 | 어디서나 | `title_features.csv` |
 | `04_rq1_correlation.py` | RQ1: 특징 14개 × 지표 3개 Spearman 상관, BH 보정, 카테고리별 강건성 | 로컬 | 그림 1, `04_*` |
 | `05_cover_content_type.py` | CLIP 제로샷으로 커버 유형 분류 (person/anime/game/food/animal/scenery/other) | Kaggle | `cover_content.csv`, 검증용 100장 |
-| `06_cover_analysis.py` | 카테고리별 커버 차이, 글자 3집단 ANOVA, 얼굴 효과 재분석, 카테고리 안 비교 | 로컬 | 그림 3~6, `06A~D_*` |
+| `05b_validate_content_type.py` | 사람 라벨로 CLIP 검증: Fleiss' κ, 다수결 기준 정확도·Cohen's κ, 3그룹 정확도 | 어디서나 | `05b_validation.txt` |
+| `06_cover_analysis.py` | 카테고리별 커버 차이, 글자 3집단 ANOVA, 얼굴 효과 재분석, 카테고리 안 비교, CLIP 확신도 ≥ 0.5 강건성 | 로컬 | 그림 3~6, `06A~D_*` |
 | `07_cover_typicality.py` | 커버 전형성 가설 | 로컬 | 그림 7, `07_*` |
-| `08_conversion_by_category.py` | 카테고리별 조회→반응 전환: 전환 수준 Welch ANOVA, 카테고리별 ln–ln 기울기 | 로컬 | 그림 8, `08_*` |
+| `08_conversion_by_category.py` | 카테고리별 조회→반응 전환: 전환 수준 Welch ANOVA, 카테고리별 ln–ln 기울기, 희석 가설(대중성 vs 기울기) | 로컬 | 그림 8, `08_*` |
+| `notebooks/09_hashtag_analysis.ipynb` | 해시태그 사용 여부 Welch t검정·Cohen's d, 카테고리별 방향, 카테고리 통제 회귀(HC3) | Colab | 노트북 안 출력 |
 
 ```bash
 python src/01_build_targets.py
@@ -66,10 +69,47 @@ python src/02_cover_features.py --part merge
 python src/03_title_features.py
 python src/04_rq1_correlation.py
 python src/05_cover_content_type.py
+python src/05b_validate_content_type.py   # 05_content_type_check.csv에 사람 라벨을 채운 뒤
 python src/06_cover_analysis.py
 python src/07_cover_typicality.py
 python src/08_conversion_by_category.py
 ```
+
+**Kaggle에서 실행할 때**: 스크립트가 `/kaggle/input/...`(읽기 전용)에 있으므로 working으로 복사한 뒤 실행합니다.
+```python
+import glob, os, shutil
+src = os.path.dirname(glob.glob("/kaggle/input/**/08_conversion_by_category.py", recursive=True)[0])
+shutil.copytree(src, "/kaggle/working/src", dirs_exist_ok=True)
+%cd /kaggle/working
+!python src/01_build_targets.py      # 새 세션이면 먼저
+!python src/08_conversion_by_category.py
+```
+
+**해시태그 노트북(09)**: Colab용입니다. 두 번째·세 번째 셀의 `DATA_DIR`을 데이터 위치로 바꾸고, `pip install statsmodels pingouin` 후 위에서부터 실행합니다. 원본 카테고리(병합 전) 중 영상 100개 이상인 14개를 씁니다.
+
+## 주요 설정 (재현용)
+
+| 항목 | 설정 | 위치 |
+|---|---|---|
+| 커버 기본 특징 | OpenCV: 밝기·채도·색채감·대비·시각적 복잡도 | `02_cover_features.py` |
+| 얼굴 검출 | OpenCV Haar `haarcascade_frontalface_default.xml`, `scaleFactor=1.1`, `minNeighbors=5`, 최소 크기 = 이미지 너비/20(≥24px) | `02_cover_features.py` |
+| 글자 검출 | EasyOCR `Reader(["en"])` — 글자 '위치'만 쓰므로 언어 무관 | `02_cover_features.py` |
+| 커버 유형 분류 | 데이터셋 제공 CLIP-RN50 이미지 벡터 + open_clip `RN50`(openai) 글자 인코더, 유형별 설명 문장 여러 개 평균 | `05_cover_content_type.py` 상단 `PROMPTS` |
+| 검증 표본 | 무작위 100장 (`SEED = 42`) | `05_cover_content_type.py`, `config.py` |
+| 카테고리 | 영상 30개 미만 5개 병합(23 → 19개), RQ2·RQ3는 100개 이상 14개(19,456개) | `config.py`, `01`, `06`, `08` |
+| 다중비교 | Benjamini–Hochberg | `04_rq1_correlation.py` |
+
+## 보고서 수치 ↔ 파일
+
+| 보고서 | 수치 | 파일 |
+|---|---|---|
+| 데이터 전처리 | CLIP 검증 Fleiss' κ, 정확도 72%, Cohen's κ, 3그룹 86% | `results/05b_validation.txt` |
+| 표 1, RQ1 | ρ, BH 보정 후 35/42, \|ρ\| ≥ 0.1 11개 | `results/04_rq1_summary.txt`, `04_rq1_correlations.csv` |
+| RQ2 커버 | 얼굴 크기·글자 면적 η², Cramér's V = 0.47 | `results/06_summary.txt`, `06A_category_anova.csv` |
+| RQ2 커버 | 같은 유형 안 얼굴 상관 | `results/06C_face_within_type.csv` |
+| 그림 1, 표 2(커버) | 유형 η² raw → within_category, 확신도 ≥ 0.5 강건성 | `results/06D_type_effect.csv`, `06_summary.txt` |
+| RQ2 해시태그, 표 2(해시태그) | d, 카테고리별 방향, 회귀 계수 Model 1 → Model 2 | `notebooks/09_hashtag_analysis.ipynb` |
+| RQ3, 그림 2 | F, η², 기울기·95% CI, 희석 가설 ρ | `results/08_summary.txt`, `08_conversion_by_category.csv` |
 
 ## 팀 작업 방법 (브랜치)
 
@@ -124,7 +164,7 @@ git push -u origin 이름/실험내용
 | `fig07_typicality.png` | 커버 전형성 3분위별 조회·반응 |
 | `fig08_conversion.png` | 카테고리별 전환 수준과 조회→좋아요·댓글 기울기 |
 | `*_summary.txt` | 각 단계의 사람이 읽기 쉬운 요약 |
-| `05_content_type_check.csv` | CLIP 분류 수작업 검증용 무작위 100장 (`manual_type_1/2` 칸을 채워 주세요) |
+| `05_content_type_check.csv` | CLIP 분류 수작업 검증용 무작위 100장 (`manual_type_1/2/3` 칸에 사람 라벨 → `05b`로 검증) |
 
 ## 한계
 
