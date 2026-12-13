@@ -25,3 +25,22 @@ Film and Television Works 4565   -0.354   -0.584       0.630          0.610     
 ※ 댓글 수는 플랫폼 전체가 아니라 샘플 유저 10만 명의 댓글이라 댓글 기울기는 전반적으로 작게 나옴.
   댓글은 카테고리끼리 '상대 비교'로만 해석할 것.
 ※ 기울기 순위와 전환 수준 순위가 같은 방향인지 확인: Spearman(slope_like, Y2_mean) = +0.20, Spearman(slope_comment, Y3_mean) = -0.21
+
+C. 희석 가설 (대중성 = 카테고리 조회수 중앙값, n = 14)
+  Spearman(median_views, slope_like) = -0.21, p = 0.474
+  Spearman(median_views, slope_comment) = -0.69, p = 0.006
+                 category    n  median_views  slope_like
+Film and Television Works 4565     1763647.0       0.630
+                 Delicacy  714     1316255.0       0.792
+                     meme  132     1255265.0       0.767
+               Video Clip  583     1179000.0       0.651
+            Daily Sharing 2127     1152000.0       0.701
+                   Others  271     1123000.0       0.689
+                Celebrity  267     1042000.0       0.642
+                   Animal  143      969000.0       0.654
+                    Music  449      963000.0       0.812
+                  Emotion  135      907000.0       0.626
+                     Game 5259      770000.0       0.780
+                Sound Art  145      728036.0       0.880
+                   Sports  214      672645.0       0.660
+                    Anime 4452      628000.0       0.726
